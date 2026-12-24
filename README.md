@@ -1,6 +1,6 @@
 # Rezgee
 
-An Islamic matrimony platform in Arabic and English, live at **[rezgee.com](https://rezgee.com)**.
+An Islamic matrimony platform in Arabic and English, live at **[rezgee.com](https://rezgee.com)**. The first version is from July 2025.
 
 ![Rezgee home page in English](images/home.webp)
 
